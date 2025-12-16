@@ -1,0 +1,162 @@
+[
+  {
+    "Name": "iPhone 15 Pro",
+    "Description": "Apple iPhone 15 Pro with A17 Bionic chip, 256GB storage, and titanium frame.",
+    "Price": 1299.99,
+    "PictureUrl": "images/products/iphone15pro.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 1
+  },
+  {
+    "Name": "Samsung Galaxy S24 Ultra",
+    "Description": "Flagship Android smartphone with 200MP camera and S-Pen.",
+    "Price": 1199.00,
+    "PictureUrl": "images/products/galaxys24ultra.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 2
+  },
+  {
+    "Name": "Sony WH-1000XM5",
+    "Description": "Industry-leading noise-canceling wireless headphones.",
+    "Price": 399.99,
+    "PictureUrl": "images/products/sonywh1000xm5.png",
+    "ProductTypeId": 5,
+    "ProductBrandId": 3
+  },
+  {
+    "Name": "Lenovo ThinkPad X1 Carbon",
+    "Description": "Ultra-light business laptop with Intel Core i7 and 16GB RAM.",
+    "Price": 1599.00,
+    "PictureUrl": "images/products/thinkpadx1.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 4
+  },
+  {
+    "Name": "Dell XPS 15",
+    "Description": "Premium Windows laptop with OLED display and RTX 4060 GPU.",
+    "Price": 1899.99,
+    "PictureUrl": "images/products/dellxps15.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 5
+  },
+  {
+    "Name": "HP Spectre x360",
+    "Description": "Convertible touchscreen laptop with 12th Gen Intel processor.",
+    "Price": 1399.00,
+    "PictureUrl": "images/products/hpspectre.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 6
+  },
+  {
+    "Name": "Asus ROG Strix G16",
+    "Description": "High-performance gaming laptop with RTX 4070 GPU.",
+    "Price": 1799.99,
+    "PictureUrl": "images/products/asusrog.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 7
+  },
+  {
+    "Name": "Xiaomi Mi 14 Pro",
+    "Description": "Flagship phone with Leica camera system and Snapdragon 8 Gen 3.",
+    "Price": 899.00,
+    "PictureUrl": "images/products/mi14pro.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 8
+  },
+  {
+    "Name": "Google Pixel 8",
+    "Description": "Android phone with Tensor G3 chip and AI photo editing.",
+    "Price": 799.00,
+    "PictureUrl": "images/products/pixel8.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 9
+  },
+  {
+    "Name": "OnePlus 12",
+    "Description": "Flagship phone with AMOLED display and fast charging.",
+    "Price": 749.00,
+    "PictureUrl": "images/products/oneplus12.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 10
+  },
+  {
+    "Name": "Huawei MateBook X Pro",
+    "Description": "Slim and elegant ultrabook with 3K touchscreen display.",
+    "Price": 1599.99,
+    "PictureUrl": "images/products/matebookxpro.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 11
+  },
+  {
+    "Name": "Acer Predator Helios 16",
+    "Description": "Powerful gaming laptop with RTX 4080 GPU and QHD display.",
+    "Price": 1999.00,
+    "PictureUrl": "images/products/helios16.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 12
+  },
+  {
+    "Name": "MSI Katana 15",
+    "Description": "Gaming laptop with Intel i7 and RTX 4060 GPU.",
+    "Price": 1299.00,
+    "PictureUrl": "images/products/msikatana.png",
+    "ProductTypeId": 2,
+    "ProductBrandId": 13
+  },
+  {
+    "Name": "Realme GT Neo 6",
+    "Description": "Midrange performance smartphone with AMOLED 144Hz display.",
+    "Price": 499.00,
+    "PictureUrl": "images/products/realmegt6.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 14
+  },
+  {
+    "Name": "Nokia G60 5G",
+    "Description": "Affordable 5G smartphone with durable recycled build.",
+    "Price": 299.00,
+    "PictureUrl": "images/products/nokiag60.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 15
+  },
+  {
+    "Name": "Oppo Find X7",
+    "Description": "Flagship smartphone with periscope zoom camera.",
+    "Price": 899.00,
+    "PictureUrl": "images/products/oppofindx7.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 16
+  },
+  {
+    "Name": "Vivo V30 Pro",
+    "Description": "Stylish midrange phone with Zeiss optics.",
+    "Price": 549.00,
+    "PictureUrl": "images/products/vivov30pro.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 17
+  },
+  {
+    "Name": "Motorola Edge 40",
+    "Description": "Curved OLED smartphone with clean Android experience.",
+    "Price": 599.00,
+    "PictureUrl": "images/products/edge40.png",
+    "ProductTypeId": 1,
+    "ProductBrandId": 18
+  },
+  {
+    "Name": "Razer BlackWidow V4 Pro",
+    "Description": "Mechanical RGB gaming keyboard with wrist rest.",
+    "Price": 229.00,
+    "PictureUrl": "images/products/razerkeyboard.png",
+    "ProductTypeId": 7,
+    "ProductBrandId": 19
+  },
+  {
+    "Name": "Logitech MX Master 3S",
+    "Description": "Ergonomic wireless mouse for productivity and precision.",
+    "Price": 129.00,
+    "PictureUrl": "images/products/mxmaster3s.png",
+    "ProductTypeId": 8,
+    "ProductBrandId": 20
+  }
+]

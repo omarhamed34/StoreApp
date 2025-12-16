@@ -1,0 +1,22 @@
+[
+  { "Name": "Apple" },
+  { "Name": "Samsung" },
+  { "Name": "Sony" },
+  { "Name": "Lenovo" },
+  { "Name": "Dell" },
+  { "Name": "HP" },
+  { "Name": "Asus" },
+  { "Name": "Xiaomi" },
+  { "Name": "Google" },
+  { "Name": "OnePlus" },
+  { "Name": "Huawei" },
+  { "Name": "Acer" },
+  { "Name": "MSI" },
+  { "Name": "Realme" },
+  { "Name": "Nokia" },
+  { "Name": "Oppo" },
+  { "Name": "Vivo" },
+  { "Name": "Motorola" },
+  { "Name": "Razer" },
+  { "Name": "Logitech" }
+]

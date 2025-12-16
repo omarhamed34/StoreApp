@@ -1,0 +1,113 @@
+ <div class="container-fluid">
+  <div class="row">
+ 
+ <!-- SIDEBAR -->
+    <div class="col-md-3">
+      <div class="card p-3 shadow-sm">
+
+        <!-- Search -->
+        <input 
+          type="text" 
+          class="form-control mb-3"
+          placeholder="Search..."
+          [(ngModel)]="search"
+          (keyup)="loadProducts()"
+        />
+
+        <!-- Brands -->
+        <h6>Brands</h6>
+        <select 
+          class="form-select mb-3"
+          [(ngModel)]="brandId"
+          (change)="loadProducts()"
+        >
+          <option [ngValue]="null">All Brands</option>
+          <option *ngFor="let b of brands" [value]="b.id">
+            {{ b.name }}
+          </option>
+        </select>
+
+        <!-- Types -->
+        <h6>Types</h6>
+        <select 
+          class="form-select mb-3"
+          [(ngModel)]="typeId"
+          (change)="loadProducts()"
+        >
+          <option [ngValue]="null">All Types</option>
+          <option *ngFor="let t of types" [value]="t.id">
+            {{ t.name }}
+          </option>
+        </select>
+
+        <!-- Sort -->
+        <h6>Sort</h6>
+        <select 
+          class="form-select mb-3"
+          [(ngModel)]="sort"
+          (change)="loadProducts()"
+        >
+          <option value="">Default</option>
+          <option value="nameAsc">Name Asc</option>
+          <option value="nameDesc">Name Desc</option>
+          <option value="priceAsc">Price Low → High</option>
+          <option value="priceDesc">Price High → Low</option>
+        </select>
+<!-- Page Size -->
+<h6>Products per page</h6>
+<select 
+  class="form-select mb-3"
+  [(ngModel)]="pageSize"
+  (change)="changePageSize()"
+>
+  <option [value]="5">5</option>
+  <option [value]="10">10</option>
+  <option [value]="20">20</option>
+  <option [value]="30">30</option>
+  <option [value]="50">50</option>
+</select>
+
+      </div>
+
+    </div>
+
+    <!-- PRODUCTS GRID -->
+    <div class="col-md-9">
+      <div class="row g-3">
+        <div class="col-md-4" *ngFor="let product of products">
+          <div class="card h-100 shadow-sm">
+         <img [src]="'assets/' + product.pictureUrl" class="card-img-top" />
+
+
+
+            <div class="card-body">
+              <h5>{{ product.name }}</h5>
+              <p>{{ product.description }}</p>
+            </div>
+            <div class="card-footer">
+              <strong>${{ product.price }}</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pagination -->
+      <nav class="mt-3">
+        <ul class="pagination">
+          <li class="page-item" [class.disabled]="pageIndex === 1">
+            <button class="page-link" (click)="previousPage()">Previous</button>
+          </li>
+
+          <li class="page-item">
+            <span class="page-link">{{ pageIndex }}</span>
+          </li>
+
+          <li class="page-item">
+            <button class="page-link" (click)="nextPage()">Next</button>
+          </li>
+        </ul>
+      </nav>
+
+    </div>
+  </div>
+</div>

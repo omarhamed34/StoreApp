@@ -1,0 +1,42 @@
+<div class="container mt-3">
+  <h4>Add New Product</h4>
+
+  <div class="mb-3">
+    <label>Name</label>
+    <input class="form-control" [(ngModel)]="product.name" />
+  </div>
+
+  <div class="mb-3">
+    <label>Description</label>
+    <textarea class="form-control" [(ngModel)]="product.description"></textarea>
+  </div>
+
+  <div class="mb-3">
+    <label>Price</label>
+    <input type="number" class="form-control" [(ngModel)]="product.price" />
+  </div>
+
+  <div class="mb-3">
+    <label>Type</label>
+    <select class="form-select" [(ngModel)]="product.productTypeId">
+      <option value="0">Select Type</option>
+      <option *ngFor="let t of productTypes" [value]="t.id">{{ t.name }}</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label>Brand</label>
+    <select class="form-select" [(ngModel)]="product.productBrandId">
+      <option value="0">Select Brand</option>
+      <option *ngFor="let b of productBrands" [value]="b.id">{{ b.name }}</option>
+    </select>
+  </div>
+
+  <div class="mb-3">
+    <label>Product Image</label>
+    <input type="file" class="form-control" (change)="onFileSelected($event)" />
+    <img *ngIf="imagePreview" [src]="imagePreview" alt="Preview" width="150" class="mt-2" />
+  </div>
+
+  <button class="btn btn-success" (click)="submit()">Save Product</button>
+</div>

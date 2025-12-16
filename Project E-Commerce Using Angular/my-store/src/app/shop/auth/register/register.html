@@ -1,0 +1,39 @@
+<div class="register-container">
+  <h2>Create Account</h2>
+
+  <form (ngSubmit)="submit()" #f="ngForm">
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email"
+             name="email"
+             class="form-control"
+             required
+             [(ngModel)]="model.email">
+    </div>
+
+    <div class="form-group">
+      <label>Password</label>
+      <input type="password"
+             name="password"
+             class="form-control"
+             required
+             minlength="6"
+             [(ngModel)]="model.password">
+    </div>
+
+    <div *ngIf="errors.length" class="alert alert-danger">
+  <ul>
+    <li *ngFor="let error of errors">
+      {{ error }}
+    </li>
+  </ul>
+</div>
+
+
+    <button class="btn btn-primary"
+            [disabled]="f.invalid || loading">
+      Register
+    </button>
+  </form>
+</div>

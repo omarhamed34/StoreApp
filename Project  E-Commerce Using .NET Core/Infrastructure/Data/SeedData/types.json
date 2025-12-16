@@ -1,0 +1,12 @@
+[
+  { "Name": "Smartphone" },
+  { "Name": "Laptop" },
+  { "Name": "Tablet" },
+  { "Name": "Smartwatch" },
+  { "Name": "Headphones" },
+  { "Name": "Monitor" },
+  { "Name": "Keyboard" },
+  { "Name": "Mouse" },
+  { "Name": "Speaker" },
+  { "Name": "TV" }
+]
